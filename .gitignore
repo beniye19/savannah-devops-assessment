@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.pem
+.terraform/
+*.tfstate*
+*.tfvars
+slack_url
