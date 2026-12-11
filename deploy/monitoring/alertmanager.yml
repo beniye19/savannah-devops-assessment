@@ -1,0 +1,7 @@
+route: { receiver: slack, group_by: [alertname] }
+receivers:
+  - name: slack
+    slack_configs:
+      - api_url_file: /etc/alertmanager/slack_url
+        channel: "#alerts"
+        send_resolved: true
